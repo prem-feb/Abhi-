@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>💸 Withdraw</title>
+  <link rel="stylesheet" href="withdraw.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💸 Withdraw Coins</h1>
+    <p>Your Balance: <span id="coins">0</span> coins</p>
+
+    <select id="method">
+      <option value="Paytm">Paytm</option>
+      <option value="PhonePe">PhonePe</option>
+      <option value="Google Pay">Google Pay</option>
+      <option value="Bank">Bank Transfer</option>
+    </select>
+
+    <input type="text" id="id" placeholder="Enter ID (Mobile/UPI)" />
+    <input type="number" id="amount" placeholder="Min 500 coins" />
+
+    <button id="withdrawBtn">📤 Request</button>
+    <p id="msg"></p>
+  </div>
+  <script src="withdraw.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+/* style.css */
+
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  background: #121212;
+  color: #fff;
+  padding: 20px;
+  min-height: 100vh;
+  transition: background 0.5s ease;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #00ffcc;
+  text-shadow: 0 0 5px #00ffcc;
+  margin-bottom: 10px;
+}
+
+#coins {
+  font-size: 20px;
+  color: gold;
+  font-weight: bold;
+}
+
+/* Bonus Section */
+.bonus-section {
+  margin: 15px 0;
+}
+
+/* Referral Section */
+.referral-section {
+  margin: 20px 0;
+  padding: 15px;
+  background: #1e1e1e;
+  border-radius: 10px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#referral p {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+#friendCode {
+  padding: 10px;
+  width: 70%;
+  border: 2px solid #00ffcc;
+  border-radius: 8px;
+  background: #222;
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* Game Wheel */
+#wheel {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    #ff4081 0%,    /* Math */
+    #3f51b5 17%,   /* Movies */
+    #ffc107 34%,   /* Riddles */
+    #4caf50 51%,   /* Science */
+    #9c27b0 68%,   /* GK */
+    #ff9800 85%,   /* Funny */
+    #d32f2f 92%,   /* Desi Paheliyan */
+    #388e3c 96%,   /* Earning Tips */
+    #1976d2 100%   /* Gaming Trivia */
+  );
+  margin: 30px auto;
+  position: relative;
+  transition: transform 4s ease-out;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+#pointer {
+  width: 30px;
+  height: 30px;
+  background: red;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+/* Buttons */
+button {
+  padding: 12px 24px;
+  background: #00ffcc;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  color: #111;
+  margin: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #00cc99;
+  transform: scale(1.05);
+}
+
+/* Puzzle Container */
+#puzzle-container {
+  margin-top: 20px;
+}
+
+#puzzle {
+  font-size: 24px;
+  margin: 20px;
+  padding: 15px;
+  background: #1e1e1e;
+  border-radius: 10px;
+  display: none;
+}
+
+/* Options */
+.options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.option-btn {
+  width: 80%;
+  max-width: 300px;
+  padding: 12px;
+  font-size: 18px;
+  background: #333;
+  color: white;
+  border: 2px solid #00ffcc;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.option-btn:hover {
+  background: #444;
+}
+
+/* Timer & Result */
+#timer {
+  font-size: 20px;
+  color: #ffcc00;
+  margin: 10px;
+}
+
+#category {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ff4081;
+}
+
+#result {
+  font-size: 20px;
+  margin: 10px;
+  min-height: 30px;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  font-size: 16px;
+}
+
+footer a {
+  color: #00ffcc;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

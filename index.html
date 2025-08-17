@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎯 Spin & Solve</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- 🔥 Firebase SDK (Auto Added by Bhai) -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🎯 Spin & Solve</h1>
+    <div id="coins">Coins: 0</div>
+  </header>
+
+  <section class="bonus-section">
+    <button id="dailyBonus">🎁 Daily Bonus (20 Coins)</button>
+  </section>
+
+  <section class="referral-section">
+    <div id="referral">
+      <p>Apna code: <b id="myCode">SPIN@12345</b></p>
+      <input type="text" id="friendCode" placeholder="Doston ka code daalo" />
+      <button id="applyReferral">Apply Code</button>
+    </div>
+  </section>
+
+  <section class="game-section">
+    <div id="wheel"></div>
+    <div id="pointer"></div>
+    <button id="spinBtn">SPIN NOW</button>
+  </section>
+
+  <div id="category"></div>
+
+  <div id="puzzle-container">
+    <div id="puzzle"></div>
+    <div id="timer"></div>
+    <div id="result"></div>
+    <div id="options" class="options"></div>
+  </div>
+
+  <footer>
+    <p>
+      <a href="withdraw.html" target="_blank">💸 Withdraw Coins</a> | 
+      <a href="admin.html" target="_blank">🔐 Admin Panel</a>
+    </p>
+  </footer>
+
+  <!-- Game Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
